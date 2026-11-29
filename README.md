@@ -28,6 +28,13 @@ framework behind a family of native desktop apps. It plays music through
 The interface includes complete
 [translations for all supported languages](docs/_reference/translating.md#languages-and-coverage).
 
+## Android preview
+
+The `android/` project is a native Android companion that starts with local
+music: it asks for Android's audio-library permission, lists music available on
+the phone, and plays it with system media controls. It does not yet include
+Spotify sign-in or streaming. See [the Android build guide](android/README.md).
+
 **Playback needs Spotify Premium.** Free accounts can browse and search, but
 cannot play music through Spotifast.
 
